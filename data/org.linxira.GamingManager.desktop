@@ -2,7 +2,7 @@
 Name=Linxira Gaming Manager
 Comment=Manage game libraries, compatibility tools, and backups
 Exec=linxira-gaming-manager
-Icon=applications-games
+Icon=linxira-gaming-manager
 Terminal=false
 Type=Application
 Categories=Game;Utility;

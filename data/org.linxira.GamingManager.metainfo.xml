@@ -17,7 +17,7 @@
   <developer id="org.linxira">
     <name>Linxira OS</name>
   </developer>
-  <releases>
+  <releases><release version="0.3.1" date="2026-10-24" />
     <release version="0.3.0" date="2026-07-26" />
   </releases>
   <content_rating type="oars-1.1" />
