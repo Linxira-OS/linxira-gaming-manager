@@ -3,6 +3,7 @@ Name=Linxira Gaming Manager
 Comment=Manage game libraries, compatibility tools, and backups
 Exec=linxira-gaming-manager
 Icon=linxira-gaming-manager
+StartupWMClass=linxira-gaming-manager
 Terminal=false
 Type=Application
 Categories=Game;Utility;

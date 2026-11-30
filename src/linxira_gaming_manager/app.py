@@ -488,6 +488,7 @@ def main():
         return 1
     application = QApplication(sys.argv)
     application.setApplicationName("Linxira Gaming Manager")
+    application.setDesktopFileName("org.linxira.GamingManager")
     application.setOrganizationName("Linxira")
     window = GamingWindow()
     window.show()
